@@ -1,0 +1,6 @@
+age = int(input("What's your age?"))
+if age >= 10 and age <=20:
+ print("You can go")
+else:
+  print("Not allowed")
+print("Thank you")
